@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    @apply font-sans bg-sand-light text-navy antialiased;
+  }
+  h1, h2, h3, h4 { @apply font-display; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-navy text-white font-semibold transition hover:bg-navy-dark disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-tan {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-md bg-tan text-white font-semibold transition hover:bg-tan/90 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-md text-navy font-medium transition hover:bg-sand-dark;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-md border border-navy/30 text-navy font-medium transition hover:bg-navy/5;
+  }
+  .input {
+    @apply w-full px-3 py-2 rounded-md border border-navy/15 bg-white focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy/40 transition;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-soft p-6;
+  }
+  .pill {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+  }
+}
